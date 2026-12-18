@@ -1,0 +1,1 @@
+{"builds":[{"chipFamily":"ESP32-C3","parts":[{"offset":0,"path":"cyber-fish-tank-merged.bin"}]}],"name":"赛博鱼缸","new_install_prompt_erase":true,"version":"1.0.0"}
