@@ -1,0 +1,13 @@
+{
+  "name": "赛博鱼缸·斗鱼版",
+  "version": "1.0.0",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-C3",
+      "parts": [
+        { "path": "betta-merged.bin", "offset": 0 }
+      ]
+    }
+  ]
+}
